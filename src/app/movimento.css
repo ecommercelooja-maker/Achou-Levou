@@ -186,8 +186,10 @@
   .rodape-marca-bloco { grid-column: auto; }
 }
 .rodape-marca { display: inline-flex; align-items: center; gap: 9px; font-family: var(--titulo); font-weight: 800; font-size: 26px; color: #fff; margin: 0 0 10px; letter-spacing: -.02em; }
-.rodape-marca em { font-style: normal; color: var(--ciano); margin-left: -4px; }
-.rodape-icone { width: 34px; height: 34px; display: block; }
+/* Logo oficial num cartão claro: o carrinho preto da arte some sobre o fundo escuro do rodapé. */
+.rodape-marca { background: #fff; border-radius: 18px; padding: 10px 14px; box-shadow: 0 10px 30px rgba(0, 0, 0, .25); }
+.rodape-marca-bloco .rodape-marca { margin-bottom: 16px; }
+.rodape-logo { display: block; height: 110px; width: auto; }
 .rodape-marca-bloco p { margin: 0; max-width: 40ch; font-size: 14px; }
 .rodape-selos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .rodape-selos span { font-size: 12.5px; font-weight: 600; color: #fbdbe0; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .12); border-radius: 999px; padding: 5px 12px; }

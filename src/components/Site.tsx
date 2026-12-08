@@ -1,4 +1,4 @@
-import { IconeEtiqueta, IconeTelegram, IconeZap } from "@/components/Logo";
+import { IconeTelegram, IconeZap, LogoMarca } from "@/components/Logo";
 import { Anim } from "@/components/Pecas";
 import { Medicao, Navegacao } from "@/components/Conversao";
 import { Movimento, VoltarTopo } from "@/components/Movimento";
@@ -17,13 +17,8 @@ export function Cabecalho({ home = false }: { home?: boolean }) {
     <>
       <div className="topbar">
         <div className="topbar-int">
-          <a className="topbar-marca" href="/">
-            <span className="topbar-icone">
-              <IconeEtiqueta />
-            </span>
-            <span>
-              Achou,<em>Levou</em>
-            </span>
+          <a className="topbar-marca" href="/" aria-label="Promo Achou Levou — página inicial">
+            <LogoMarca className="topbar-logo" altura={240} prioridade />
           </a>
           <nav className="topbar-nav" aria-label="Menu">
             <a href={ancora(home, "exemplos")}>Exemplos</a>
@@ -82,10 +77,7 @@ export function Rodape({ home = false }: { home?: boolean }) {
           <div className="rodape-colunas">
             <div className="rodape-marca-bloco">
               <p className="rodape-marca">
-                <span className="rodape-icone">
-                  <IconeEtiqueta corpo="#fff" simbolo="#c8102e" />
-                </span>
-                Achou,<em>Levou</em>
+                <LogoMarca className="rodape-logo" altura={480} />
               </p>
               <p>
                 Curadoria independente de promoções de eletrônicos, eletrodomésticos e enxoval, divulgadas em grupo no
