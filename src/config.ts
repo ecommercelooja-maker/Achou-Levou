@@ -9,10 +9,9 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://achou-levo
 // Razão social, CNPJ, endereço e e-mail ficam em src/lib/empresa.ts.
 
 // Links de convite dos grupos de WhatsApp (eletrônicos, eletrodomésticos e enxoval, todos juntos).
-// O botão sorteia, a cada clique, um dos primeiros WHATSAPP_ALTERNAR links da lista, dividindo as entradas entre eles.
-// Quando um grupo lotar, tire o link dele e o próximo da lista entra no revezamento.
+// O botão principal ("Entrar no grupo") usa o 1º link da lista e o botão "Prefiro Telegram" usa o 2º.
+// Quando um grupo lotar, tire o link dele e os próximos sobem uma posição.
 // Ao criar um grupo novo, adicione o link no fim da lista.
-export const WHATSAPP_ALTERNAR = 2;
 export const LINKS_WHATSAPP: string[] = [
   "https://chat.whatsapp.com/Hnt3zq2NhgA5lUdRvUZV8i",
   "https://chat.whatsapp.com/Fwh1e2m4LwO9waOGjI6y4v",
