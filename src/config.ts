@@ -13,8 +13,8 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://achou-levo
 // Quando um grupo lotar, tire o link dele e os próximos sobem uma posição.
 // Ao criar um grupo novo, adicione o link no fim da lista.
 export const LINKS_WHATSAPP: string[] = [
-  "https://chat.whatsapp.com/Hnt3zq2NhgA5lUdRvUZV8i",
   "https://chat.whatsapp.com/Fwh1e2m4LwO9waOGjI6y4v",
+  "https://chat.whatsapp.com/Hnt3zq2NhgA5lUdRvUZV8i",
   "https://chat.whatsapp.com/LiKZ4jL0Gw29PBQBlglVFg",
   "https://chat.whatsapp.com/C9sC5BKFqL1BbOjikEjjGB",
   "https://chat.whatsapp.com/H2qtR7CtBEu4WZvpSGlYLP",
